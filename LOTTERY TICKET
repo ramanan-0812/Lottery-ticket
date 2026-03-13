@@ -1,0 +1,14 @@
+import random
+
+names = []
+
+n = int(input("How many participants? "))
+
+for i in range(n):
+    name = input("Enter name: ")
+    names.append(name)
+
+print("\nParticipants:", names)
+winner = random.choice(names)
+
+print("\n🎉 The winner is:", winner)
